@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.monaartecigana.com.br/landing/meus-segredos-para-um-ano-magico/sitemap.xml
